@@ -366,7 +366,7 @@ post('menu',{
 
 201 
 
-	{
+  {
     id: '1'
     time: '2021/01/01',
     type: MealType.lunch,
