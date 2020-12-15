@@ -39,14 +39,14 @@ post('ingredients', {
   unit: 'g'
   amount: 1000
   channels: [
-  	{
+    {
       name: '步步高超市'，
       price: 100
     },
     {
       name: '淘宝',
       url: 'http://www.taobao.com/',
-  		price: 80
+      price: 80
     }
   ]
 })
@@ -58,14 +58,14 @@ post('ingredients', {
   period: '14',
   unit: 'kg'
   channels: [
-  	{
+    {
       name: '步步高超市'，
       price: 100
     },
     {
       name: '淘宝',
       url: 'http://www.taobao.com/',
-  		price: 80
+      price: 80
     }
   ]
 }
@@ -81,14 +81,14 @@ put('ingredients', {
   period: '14',
   unit: 'kg'
   channels: [
-  	{
+    {
       name: '步步高超市'，
       price: 100
     },
     {
       name: '淘宝',
       url: 'http://www.taobao.com/',
-  		price: 80
+      price: 80
     }
   ]
 })
@@ -100,14 +100,14 @@ put('ingredients', {
   period: '14',
   unit: 'kg'
   channels: [
-  	{
+    {
       name: '步步高超市'，
       price: 100
     },
     {
       name: '淘宝',
       url: 'http://www.taobao.com/',
-  		price: 80
+      price: 80
     }
   ]
 }
@@ -149,15 +149,15 @@ get('recipe')
 
 ```typescript
 post('recipe'，{
-	name: '香菜牛肉',
-	url: 'http://www.bilibili.com/',
+  name: '香菜牛肉',
+  url: 'http://www.bilibili.com/',
   text: 'rich text',
   ingredients: [
      {
-     		id: '1',
-     		amount: 250
+     	id: '1',
+     	amount: 250
      },
-  	 {
+     {
        id: '2'，
        amount: 100
      }
@@ -167,16 +167,16 @@ post('recipe'，{
 201 
 {
   id: '1'
-	name: '香菜牛肉',
-	url: 'http://www.bilibili.com/',
+  name: '香菜牛肉',
+  url: 'http://www.bilibili.com/',
   text: 'rich text',
   ingredients: [
      {
-     		id: '1',
+     	id: '1',
         name: '牛肉'
-     		amount: 250
+     	amount: 250
      },
-  	 {
+     {
        id: '2'，
        name: '香菜'
        amount: 100
@@ -190,15 +190,15 @@ post('recipe'，{
 ```typescript
 put('recipe'，{
   id: '1',
-	name: '香菜牛肉',
-	url: 'http://www.bilibili.com/',
+  name: '香菜牛肉',
+  url: 'http://www.bilibili.com/',
   text: 'rich text',
   ingredients: [
      {
-     		id: '1',
-     		amount: 250
+     	id: '1',
+     	amount: 250
      },
-  	 {
+     {
        id: '2'，
        amount: 100
      }
@@ -208,17 +208,17 @@ put('recipe'，{
 201 
 {
   id: '1'
-	name: '香菜牛肉',
-	url: 'http://www.bilibili.com/',
+  name: '香菜牛肉',
+  url: 'http://www.bilibili.com/',
   text: 'rich text',
   ingredients: [
      {
-     		id: '1',
+     	id: '1',
         name: '牛肉'
-     		amount: 250,
+     	amount: 250,
         unit: 'g'
      },
-  	 {
+     {
        id: '2'，
        name: '香菜'
        amount: 100,
@@ -242,7 +242,7 @@ get('stock')
     name: '牛肉',
     amount: 1000,
     purchaseDate: '2021/01/01',
-   	ingredientsId: '1'
+    ingredientsId: '1'
   }
 ]
 ```
@@ -293,7 +293,7 @@ enum MealType{
   dinner
 }
 enum MealStaus {
-	ready,
+  ready,
   used
 }
 ```
@@ -309,7 +309,7 @@ get('menu')
   {
     id: '1'
     time: '2021/01/01',
-   	type: MealType.lunch,
+    type: MealType.lunch,
     recipeId: '1',
     status: MealStatus.ready,
     name: '香菜牛肉',
@@ -331,7 +331,7 @@ get('menu')
               url: 'http://www.taobao.com/',
               price: 80
             }
-        	]
+          ]
        },
        {
          id: '2'，
@@ -369,7 +369,7 @@ post('menu',{
 	{
     id: '1'
     time: '2021/01/01',
-   	type: MealType.lunch,
+    type: MealType.lunch,
     recipeId: '1',
     status: MealStatus.ready,
     name: '香菜牛肉',
@@ -391,7 +391,7 @@ post('menu',{
               url: 'http://www.taobao.com/',
               price: 80
             }
-        	]
+          ]
        },
        {
          id: '2'，
@@ -430,7 +430,7 @@ put('menu',{
  {
     id: '1'
     time: '2021/01/01',
-   	type: MealType.lunch,
+    type: MealType.lunch,
     recipeId: '1',
     status: MealStatus.used,
     name: '香菜牛肉',
@@ -452,7 +452,7 @@ put('menu',{
               url: 'http://www.taobao.com/',
               price: 80
             }
-        	]
+          ]
        },
        {
          id: '2'，
