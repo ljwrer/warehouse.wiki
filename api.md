@@ -13,11 +13,11 @@ get('ingredients')
     id: '1'
     name: '牛肉',
     period: '14',
-    unit: 'kg'，
-    isSeasoning: false
+    unit: 'kg',
+    isSeasoning: false,
     channels: [
       {
-        name: '步步高超市'，
+        name: '步步高超市',
         price: 100
       },
       {
