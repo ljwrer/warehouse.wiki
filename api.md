@@ -308,7 +308,7 @@ get('menu')
 [
   {
     id: '1'
-    time: '2021/01/01',
+    cookDate: '2021/01/01',
     type: MealType.lunch,
     recipeId: '1',
     status: MealStatus.ready,
@@ -360,7 +360,7 @@ get('menu')
 ```typescript
 post('menu',{
   recipeId: '1',
-  time: '2021/01/01',
+  cookDate: '2021/01/01',
   type: MealType.lunch
 })
 
@@ -368,7 +368,7 @@ post('menu',{
 
   {
     id: '1'
-    time: '2021/01/01',
+    cookDate: '2021/01/01',
     type: MealType.lunch,
     recipeId: '1',
     status: MealStatus.ready,
@@ -429,7 +429,7 @@ put('menu',{
 
  {
     id: '1'
-    time: '2021/01/01',
+    cookDate: '2021/01/01',
     type: MealType.lunch,
     recipeId: '1',
     status: MealStatus.used,
